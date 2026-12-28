@@ -2,7 +2,7 @@
 
 A free SPAD S.XIII C.1 fighter of 1918 for DCS World, by PaleRider37 Studios: outside model, clickable cockpit, own flight model, seven paint schemes and two Instant Action missions. Early test version.
 
-**Testers wanted for version 0.2.33. It has not been flown yet.** Version 0.2.32 was flown in DCS: the guns and the flight in the air worked, but the aircraft swung around and could not take off. Version 0.2.33 has a fix for that. It worked in our own test program, but it is not proved in DCS.
+**Version 0.2.33 has been flown in DCS once, on 27 December 2026.** It took off, fired both guns, landed and rolled to a stop. The take-off stayed straight, which version 0.2.32 could not do. More testers are welcome.
 
 ## New since 0.2.27
 - **Take-off:** less sideways grip at the main wheels, and the nose resists swinging while the wheels are on the ground. The handling in the air is the same.
@@ -46,7 +46,8 @@ The usual single-engine controls of DCS. In the cockpit, the mouse works the thr
 Open the throttle fully within about four seconds. Push the stick a little forward from about 45 km/h, and keep the nose straight with small pedal movements. It lifts off at about 110 to 130 km/h.
 
 ## Known limits
-- The take-off fix and the running watch are not proved in DCS yet.
+- One test flight so far. On landing it can lean over far enough for a wingtip to touch the ground.
+- `INSTALL.txt` in the zip was written before that flight and still says the version has not been flown.
 - The pilot's head does not move. Some parts outside are still simple, and there is almost no wear.
 - The engine sound is made by computer. VR is not tested.
 - For testing, the mod writes `Saved Games\DCS\Logs\Spad13_flight.csv`. It stays on your PC.
