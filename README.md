@@ -2,21 +2,23 @@
 
 A free SPAD S.XIII C.1 fighter of 1918 for DCS World, by PaleRider37 Studios: outside model, clickable cockpit, own flight model, seven paint schemes and two Instant Action missions. Early test version.
 
-**Version 0.2.33 has been flown in DCS once, on 27 December 2026.** It took off, fired both guns, landed and rolled to a stop. The take-off stayed straight, which version 0.2.32 could not do. More testers are welcome.
+**Version 0.2.34 changes only the looks and has not been flown yet.** Its flight model is the same file as in version 0.2.33, which was flown in DCS once, on 27 December 2026: it took off straight, fired both guns, landed and rolled to a stop. More testers are welcome.
 
-## New since 0.2.27
-- **Take-off:** less sideways grip at the main wheels, and the nose resists swinging while the wheels are on the ground. The handling in the air is the same.
-- **Guns:** the nose now has a clear opening in front of each barrel.
-- **Pilot** in the outside view, with helmet, goggles and scarf.
-- **Gauges:** the altimeter, the fuel gauge and the watch had no visible face. Now they do, the watch is set up to show the mission time, and the numbers are easier to read.
-- **Two more paint schemes,** and the noses, bellies and wheel covers of four older ones have their own colors.
-- **New shapes:** leather cockpit rim, stick foot, center struts, exhaust openings, radiator shutters, side sheets and gun levers.
+## New in 0.2.34
+- **Calmer cockpit colors:** darker, duller wood and brass, and less bright dials.
+- **Throttle quadrant:** toothed metal frame, brass bearings, turned wooden throttle handle, new mixture wheel and rod ends.
+- **More cockpit detail:** stick grip, ignition leads, backs of the guns and bracing wires.
+- **Outside:** the exhaust pipes come out of their openings, the radiator core shows its honeycomb, and the water pipes and the leather roll on the upper wing have better shapes.
+
+Version 0.2.33 brought the take-off fix, the pilot, readable gauges and two more paint schemes.
 
 ![The SPAD XIII from the front left](pictures/nose.jpg)
 
 **THIS MATERIAL IS NOT MADE OR SUPPORTED BY TFC.** It is not affiliated with Eagle Dynamics.
 
 ![Cockpit from the pilot's seat](pictures/cockpit.jpg)
+
+![Throttle, mixture and radiator levers](pictures/throttle.jpg)
 
 ![Airspeed gauge and altimeter](pictures/gauges.jpg)
 
@@ -30,7 +32,7 @@ All pictures are renders of the mod's own model, not taken in DCS.
 
 ## Install
 1. Close DCS.
-2. Download `SPAD-XIII_0.2.33.zip` from the [latest release](../../releases/latest) and unpack it.
+2. Download `SPAD-XIII_0.2.34.zip` from the [latest release](../../releases/latest) and unpack it.
 3. Copy the folder `SPAD-XIII` into `Saved Games\DCS\Mods\aircraft` in your Windows user folder. Make the folders `Mods` and `aircraft` if they are not there. If you have an older version, delete its `SPAD-XIII` folder first.
 4. Check that this file exists: `Saved Games\DCS\Mods\aircraft\SPAD-XIII\entry.lua`.
 5. Start DCS. The missions are under Instant Action, SPAD XIII, Caucasus.
@@ -46,10 +48,9 @@ The usual single-engine controls of DCS. In the cockpit, the mouse works the thr
 Open the throttle fully within about four seconds. Push the stick a little forward from about 45 km/h, and keep the nose straight with small pedal movements. It lifts off at about 110 to 130 km/h.
 
 ## Known limits
-- One test flight so far. On landing it can lean over far enough for a wingtip to touch the ground.
-- `INSTALL.txt` in the zip was written before that flight and still says the version has not been flown.
+- Only one test flight so far, in version 0.2.33. On landing it can lean over far enough for a wingtip to touch the ground.
 - The pilot's head does not move. Some parts outside are still simple, and there is almost no wear.
-- The engine sound is made by computer. VR is not tested.
+- The engine sound is made by computer. VR is only lightly tested.
 - For testing, the mod writes `Saved Games\DCS\Logs\Spad13_flight.csv`. It stays on your PC.
 
 ## Tell us
